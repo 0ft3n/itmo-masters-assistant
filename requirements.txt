@@ -1,0 +1,7 @@
+requests
+pdfplumber
+beautifulsoup4
+python-dotenv
+PyPDF2
+scikit-learn
+python-telegram-bot
